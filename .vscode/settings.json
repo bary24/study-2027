@@ -1,0 +1,28 @@
+{
+  "editor.quickSuggestions": {
+    "other": "off",
+    "comments": "off",
+    "strings": "off"
+  },
+  "editor.suggestOnTriggerCharacters": true,
+  "editor.inlineSuggest.enabled": false,
+  "editor.tabCompletion": "off",
+  "editor.acceptSuggestionOnEnter": "off",
+  "editor.wordBasedSuggestions": "off",
+  "editor.snippetSuggestions": "none",
+  "editor.parameterHints.enabled": true,
+  "cursor.completions.enabled": false,
+  "cursor.cpp.disabledLanguages": ["*"],
+  "java.completion.enabled": true,
+  "java.completion.guessMethodArguments": false,
+  "java.completion.postfix.enabled": false,
+  "java.signatureHelp.enabled": true,
+  "[java]": {
+    "editor.quickSuggestions": {
+      "other": "off",
+      "comments": "off",
+      "strings": "off"
+    },
+    "editor.suggestOnTriggerCharacters": true
+  }
+}

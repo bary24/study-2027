@@ -1,6 +1,19 @@
 ## 2026-12-14 - 60 mins - I learned img and link tags in html and started study streak
+
 ## 2026-12-15 — 37 mins - Java katas (week 1) hello-world: 10 min lasagna: 27 min
+
 ## 2026-12-16 - 45 mins - I learned about html elements and css selectors
+
 ## 2026-12-17 - 56 mins - I learned about java classes and constructors
-## 2026-12-18 -       - I learned about Java booleans and comparison operators
-## 2026-12-19 -  I learned about outer display types: inline ,block and inner diplay type : flex
+
+## 2026-12-18 - - I learned about Java booleans and comparison operators
+
+## 2026-12-19 - I learned about outer display types: inline ,block and inner diplay type : flex
+
+## 2026-12-20 - I finished the first section in CSS and HTML course
+
+## 2026-12-21 - I learned how to use string methods like substring , indexOf , strip , toLowerCase and solved the exercise successfully
+
+## 2026-12-22- I learned Text Elements and lists
+
+## 2026-12-23- I learned Images and hyperlinks
