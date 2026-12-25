@@ -4,25 +4,49 @@
     "comments": "off",
     "strings": "off"
   },
-  "editor.suggestOnTriggerCharacters": true,
+  "editor.suggestOnTriggerCharacters": false,
   "editor.inlineSuggest.enabled": false,
   "editor.tabCompletion": "off",
   "editor.acceptSuggestionOnEnter": "off",
+  "editor.acceptSuggestionOnCommitCharacter": false,
   "editor.wordBasedSuggestions": "off",
   "editor.snippetSuggestions": "none",
-  "editor.parameterHints.enabled": true,
+  "editor.parameterHints.enabled": false,
   "cursor.completions.enabled": false,
-  "cursor.cpp.disabledLanguages": ["*"],
-  "java.completion.enabled": true,
+  "cursor.cpp.enable": false,
+  "cursor.cpp.disabledLanguages": [
+    "java",
+    "javascript",
+    "typescript",
+    "javascriptreact",
+    "typescriptreact",
+    "html",
+    "css",
+    "scss",
+    "json",
+    "jsonc",
+    "markdown",
+    "plaintext",
+    "python",
+    "xml",
+    "yaml"
+  ],
+  "cursor.general.enableTab": false,
+  "java.completion.enabled": false,
   "java.completion.guessMethodArguments": false,
   "java.completion.postfix.enabled": false,
-  "java.signatureHelp.enabled": true,
+  "java.signatureHelp.enabled": false,
+  "java.format.enabled": true,
+  "java.format.onType.enabled": false,
   "[java]": {
+    "editor.defaultFormatter": "redhat.java",
+    "editor.formatOnSave": true,
     "editor.quickSuggestions": {
       "other": "off",
       "comments": "off",
       "strings": "off"
     },
-    "editor.suggestOnTriggerCharacters": true
+    "editor.suggestOnTriggerCharacters": false,
+    "editor.wordBasedSuggestions": "off"
   }
 }

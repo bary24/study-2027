@@ -17,3 +17,7 @@
 ## 2026-12-22- I learned Text Elements and lists
 
 ## 2026-12-23- I learned Images and hyperlinks
+
+## 2026-12-24- I solved car assembly exercise which taught me more about maps , hash maps and integers and doubles in Java
+
+## 2026-12-25- Watched 3 videos in HTML CSS course , learnt page structuring , semantic html and installed extra extensions
