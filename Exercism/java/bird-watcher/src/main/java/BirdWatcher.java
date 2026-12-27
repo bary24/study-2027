@@ -1,32 +1,53 @@
+import java.util.stream.IntStream;
 
 class BirdWatcher {
     private final int[] birdsPerDay;
+    private static final int[] lastWeekBirdsCount = { 0, 2, 5, 3, 7, 8, 4 };
 
     public BirdWatcher(int[] birdsPerDay) {
         this.birdsPerDay = birdsPerDay.clone();
+
     }
 
     public static int[] getLastWeek() {
-        throw new UnsupportedOperationException("Please implement the BirdWatcher.getLastWeek() method");
+
+        return lastWeekBirdsCount;
+
     }
 
     public int getToday() {
-        throw new UnsupportedOperationException("Please implement the BirdWatcher.getToday() method");
+        return this.birdsPerDay[this.birdsPerDay.length - 1];
     }
 
     public void incrementTodaysCount() {
-        throw new UnsupportedOperationException("Please implement the BirdWatcher.incrementTodaysCount() method");
+        this.birdsPerDay[this.birdsPerDay.length - 1]++;
+
     }
 
     public boolean hasDayWithoutBirds() {
-        throw new UnsupportedOperationException("Please implement the BirdWatcher.hasDayWithoutBirds() method");
+        return IntStream.of(this.birdsPerDay).anyMatch(count -> count == 0);
     }
 
     public int getCountForFirstDays(int numberOfDays) {
-        throw new UnsupportedOperationException("Please implement the BirdWatcher.getCountForFirstDays() method");
+        int sum = 0;
+        for (int i = 0; i < numberOfDays; i++) {
+            if (numberOfDays > this.birdsPerDay.length) {
+                numberOfDays = this.birdsPerDay.length;
+            }
+            sum += this.birdsPerDay[i];
+        }
+        return sum;
     }
 
     public int getBusyDays() {
-        throw new UnsupportedOperationException("Please implement the BirdWatcher.getBusyDays() method");
+        int numberOfBusyDays = 0;
+        for (int num : this.birdsPerDay) {
+            if (num >= 5) {
+                numberOfBusyDays++;
+            }
+
+        }
+        return numberOfBusyDays;
+
     }
 }

@@ -23,3 +23,5 @@
 ## 2026-12-25- Watched 3 videos in HTML CSS course , learnt page structuring , semantic html and installed extra extensions
 
 ## 2026-12-26- Finished 2 exercises in HTML CSS course , read readme file for bird-watcher exercise for JAVA until ## Instructions tag
+
+## 2026-12-27- Learned about Arrays and solved Birds watcher exercise in Exercism
