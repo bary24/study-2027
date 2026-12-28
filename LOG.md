@@ -25,3 +25,5 @@
 ## 2026-12-26- Finished 2 exercises in HTML CSS course , read readme file for bird-watcher exercise for JAVA until ## Instructions tag
 
 ## 2026-12-27- Learned about Arrays and solved Birds watcher exercise in Exercism
+
+## 2026-12-28 Finished Introduction to CSS , Inline, Internal and External CSS , Combining selectors
