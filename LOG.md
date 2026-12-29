@@ -27,3 +27,5 @@
 ## 2026-12-27- Learned about Arrays and solved Birds watcher exercise in Exercism
 
 ## 2026-12-28 Finished Introduction to CSS , Inline, Internal and External CSS , Combining selectors
+
+## 2026-12-29 Finished karls-languages exercise , learned more about Lists and ArrayLists in Java
