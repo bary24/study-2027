@@ -29,3 +29,7 @@
 ## 2026-12-28 Finished Introduction to CSS , Inline, Internal and External CSS , Combining selectors
 
 ## 2026-12-29 Finished karls-languages exercise , learned more about Lists and ArrayLists in Java
+
+## 2026-12-30 Finished Frontend Combining selectors and Class and ID selectors
+
+## 2026-01-01 Finished Squeaky-clean exercise , learned more about For loop , Hash Map
